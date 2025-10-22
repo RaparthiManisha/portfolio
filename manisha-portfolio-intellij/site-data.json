@@ -1,0 +1,111 @@
+{
+  "name": "Manisha Raparthi",
+  "title": "Software Developer \u00b7 Data Analyst",
+  "location": "Albany, NY, USA",
+  "email": "raparthimanisha00@gmail.com",
+  "phone": "+1 (838) 267-2911",
+  "linkedin": "www.linkedin.com/in/raparthi-manisha-669aa3214",
+  "summary": "Detail-oriented Data Analyst and Software Developer with hands-on experience in HTML, CSS, JavaScript, React.js, Java, Python, REST APIs and SQL. Skilled in troubleshooting, data analytics, and deploying scalable solutions on AWS (EC2, S3, Lambda). Passionate about building full-stack apps and collaborating to deliver secure, reliable software.",
+  "skills": {
+    "Programming": [
+      "C",
+      "Java",
+      "Python",
+      "SQL"
+    ],
+    "Web": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "REST APIs"
+    ],
+    "Frameworks": [
+      "Spring",
+      "Spring Boot",
+      "Hibernate"
+    ],
+    "Databases": [
+      "MySQL"
+    ],
+    "Cloud": [
+      "AWS (EC2, S3, Lambda)"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "IntelliJ IDEA",
+      "Postman",
+      "Jenkins",
+      "Docker"
+    ],
+    "Data/Analytics": [
+      "Pandas",
+      "NumPy",
+      "Power BI",
+      "Tableau",
+      "Excel"
+    ]
+  },
+  "experience": [
+    {
+      "role": "Full Stack Developer Intern",
+      "company": "Wipro",
+      "start": "Jun 2022",
+      "end": "Jun 2023",
+      "bullets": [
+        "Built and deployed full\u2011stack modules with React.js, HTML, and CSS.",
+        "Developed RESTful APIs for real\u2011time data exchange between front\u2011end and back\u2011end systems.",
+        "Designed MySQL schemas and optimized queries for performance and data integrity.",
+        "Used Git/GitHub workflows and CI/CD to automate builds, tests, and deployments.",
+        "Collaborated with cross\u2011functional teams to troubleshoot and resolve issues."
+      ]
+    }
+  ],
+  "certs": [
+    "AWS Certified Developer \u2013 Associate",
+    "Career Essentials in Data Analysis \u2013 Microsoft"
+  ],
+  "projects": [
+    {
+      "name": "Healthcare Management Platform",
+      "stack": [
+        "React.js",
+        "Spring Boot",
+        "Hibernate",
+        "MySQL",
+        "AWS (EC2, RDS, S3)",
+        "WebRTC",
+        "JWT/OAuth"
+      ],
+      "desc": "Multi\u2011role platform for patients, doctors, admins, and insurance agents with tele\u2011consultations, appointments, prescriptions, and claims; microservices + CI/CD; HIPAA\u2011aligned logging and RBAC."
+    },
+    {
+      "name": "Employee Management System",
+      "stack": [
+        "React.js",
+        "Spring Boot",
+        "Hibernate",
+        "MySQL",
+        "AWS (EC2, RDS)",
+        "JWT/OAuth"
+      ],
+      "desc": "HR dashboards, payroll, leave management, attendance tracking, and analytics; PDF/Excel exports; role\u2011based access with JWT and OAuth; deployed with CI/CD and CloudWatch monitoring."
+    },
+    {
+      "name": "E\u2011commerce Application",
+      "stack": [
+        "React.js",
+        "Spring Boot",
+        "MySQL",
+        "JWT",
+        "AWS (EC2, RDS, S3)"
+      ],
+      "desc": "Product catalog, cart/checkout, payments, and admin/seller/customer dashboards with real\u2011time inventory and scalable microservices."
+    }
+  ],
+  "education": [
+    "M.S. in Data Science \u2013 University at Albany (SUNY), Albany, NY",
+    "B.E. in Electronics & Communication \u2013 Malla Reddy Engineering College for Women, Hyderabad, India"
+  ]
+}
